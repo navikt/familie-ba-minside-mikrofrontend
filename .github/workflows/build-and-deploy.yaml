@@ -94,7 +94,7 @@ jobs:
         with:
           persist-credentials: false
       - name: "Deploy to dev"
-        uses: "nais/deploy/actions/deploy@92b98b553310e3c9b581006f6c5fa969efd3d3e0" # ratchet:nais/deploy/actions/deploy@v2
+        uses: "nais/deploy/actions/deploy@35c909a539abe11f58759a953a131cb33236248d" # ratchet:nais/deploy/actions/deploy@v2
         env:
           CLUSTER: dev-gcp
           RESOURCE: nais/dev-gcp/nais.yaml
@@ -112,7 +112,7 @@ jobs:
         with:
           persist-credentials: false
       - name: "Deploy to prod"
-        uses: "nais/deploy/actions/deploy@92b98b553310e3c9b581006f6c5fa969efd3d3e0" # ratchet:nais/deploy/actions/deploy@v2
+        uses: "nais/deploy/actions/deploy@35c909a539abe11f58759a953a131cb33236248d" # ratchet:nais/deploy/actions/deploy@v2
         env:
           CLUSTER: prod-gcp
           RESOURCE: nais/prod-gcp/nais.yaml
